@@ -1,100 +1,217 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>A207427 LIU YUYANG ePortfolio</title>
-
 <style>
-
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+html{
+scroll-behavior:smooth;
+}
 body{
-    margin:0;
-    font-family:Arial, sans-serif;
-    background:#f4f4f4;
+font-family:Arial, sans-serif;
+background:#f2f7ff;
+color:#1f2937;
+line-height:1.6;
 }
-
 header{
-    background:white;
-    padding:20px;
-    text-align:center;
-    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+background:linear-gradient(135deg,#2563eb,#38bdf8);
+color:white;
+text-align:center;
+padding:70px 20px;
 }
-
 header h1{
-    margin:0;
-    color:#2E7D32;
+font-size:44px;
+margin-bottom:15px;
 }
-
-.container{
-    max-width:1400px;
-    margin:auto;
-    padding:30px;
+header p{
+max-width:900px;
+margin:auto;
+font-size:18px;
 }
-
+nav{
+position:sticky;
+top:0;
+z-index:100;
+background:white;
+padding:16px;
+text-align:center;
+box-shadow:0 3px 12px rgba(0,0,0,0.1);
+}
+nav a{
+text-decoration:none;
+color:#111827;
+font-weight:bold;
+margin:0 18px;
+font-size:16px;
+}
+section{
+max-width:1200px;
+margin:45px auto;
+padding:0 25px;
+}
 .section-title{
-    text-align:center;
-    margin-bottom:30px;
-    color:#333;
+font-size:34px;
+color:#2563eb;
+margin-bottom:25px;
 }
-
+.profile-card{
+background:white;
+border-radius:22px;
+padding:35px;
+display:grid;
+grid-template-columns:1.2fr 0.8fr;
+gap:30px;
+box-shadow:0 10px 30px rgba(37,99,235,0.15);
+}
+.profile-card p{
+margin:12px 0;
+font-size:17px;
+}
+.sdg-box{
+background:#fff8d8;
+border:2px solid #facc15;
+border-radius:18px;
+padding:30px;
+text-align:center;
+}
+.sdg-box h2{
+color:#2563eb;
+font-size:32px;
+}
 .grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(400px,1fr));
-    gap:25px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(330px,1fr));
+gap:28px;
 }
-
 .card{
-    background:white;
-    border-radius:12px;
-    overflow:hidden;
-    box-shadow:0 2px 8px rgba(0,0,0,0.15);
+background:white;
+border-radius:18px;
+overflow:hidden;
+box-shadow:0 8px 25px rgba(0,0,0,0.12);
+transition:transform 0.2s;
 }
-
+.card:hover{
+transform:translateY(-5px);
+}
 .card iframe{
-    width:100%;
-    height:250px;
-    border:none;
+width:100%;
+height:230px;
+border:none;
 }
-
 .card-content{
-    padding:20px;
+padding:24px;
 }
-
-.card h3{
-    margin-top:0;
-    color:#2E7D32;
+.card-content h3{
+font-size:23px;
+margin-bottom:12px;
+color:#111827;
 }
-
+.card-content p{
+color:#4b5563;
+margin-bottom:12px;
+}
+.btn{
+display:inline-block;
+background:#2563eb;
+color:white;
+padding:12px 18px;
+border-radius:10px;
+text-decoration:none;
+font-weight:bold;
+margin-top:8px;
+}
+.reflection,.resources{
+background:white;
+padding:32px;
+border-radius:18px;
+box-shadow:0 8px 25px rgba(0,0,0,0.1);
+}
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:14px;
+}
+.skills span{
+background:white;
+padding:13px 20px;
+border-radius:999px;
+font-weight:bold;
+box-shadow:0 4px 14px rgba(0,0,0,0.1);
+}
 footer{
-    text-align:center;
-    padding:30px;
-    color:gray;
+background:#111827;
+color:white;
+text-align:center;
+padding:28px;
+margin-top:50px;
 }
-
+@media(max-width:768px){
+header h1{
+font-size:32px;
+}
+.profile-card{
+grid-template-columns:1fr;
+}
+nav a{
+display:inline-block;
+margin:8px;
+}
+}
 </style>
-
 </head>
 
 <body>
 
 <header>
-<h1>A207427 LIU YUYANG ePortfolio</h1>
-<p>Mobile Application Development Portfolio</p>
+<h1>A207427 LIU YUYANG</h1>
+<p>Mobile Programming / Mobile Application Programming ePortfolio for TK2323/TM2213. This portfolio documents my learning journey from Lab 1 to Project 2, including Jetpack Compose, Navigation, local storage, Firebase Firestore, Weather API, and Location Sensor integration.</p>
 </header>
 
-<div class="container">
+<nav>
+<a href="#home">Home</a>
+<a href="#labs">Labs</a>
+<a href="#projects">Projects</a>
+<a href="#reflection">Reflection</a>
+<a href="#skills">Skills</a>
+<a href="#resources">Resources</a>
+</nav>
 
-<h2 class="section-title">Laboratory Works</h2>
+<section id="home">
+<div class="profile-card">
+<div>
+<h2 class="section-title">Student Profile</h2>
+<p><strong>Name:</strong> LIU YUYANG</p>
+<p><strong>Matric No:</strong> A207427</p>
+<p><strong>Programme:</strong> Mobile Programming</p>
+<p><strong>Instructor:</strong> Cikgu Izwan</p>
+<p><strong>Introduction:</strong> I am learning mobile application development using Kotlin and Jetpack Compose. My goal is to build useful and user-friendly Android applications connected with mobile features such as local storage, Firebase cloud database, APIs, and sensors.</p>
+</div>
+
+<div class="sdg-box">
+<h2>SDG 3</h2>
+<h3>Good Health and Well-Being</h3>
+<p>This SDG matters to me because students need simple tools to build healthier daily habits. My HealthTrack project helps users monitor water intake and exercise activities to support a healthier lifestyle.</p>
+</div>
+</div>
+</section>
+
+<section id="labs">
+<h2 class="section-title">Lab Submissions</h2>
 
 <div class="grid">
 
 <div class="card">
 <iframe src="https://www.youtube.com/embed/KniCRball2c" allowfullscreen></iframe>
 <div class="card-content">
-<h3>Lab 1: UI Design</h3>
-<p>Built the initial user interface using Jetpack Compose.</p>
+<h3>Lab 1: UI</h3>
+<p>Lab 1 focused on building the initial user interface using Jetpack Compose.</p>
+<p>I learned how to structure text, buttons, cards, and layouts to create a clean mobile screen.</p>
 </div>
 </div>
 
@@ -102,7 +219,8 @@ footer{
 <iframe src="https://www.youtube.com/embed/hVLXfvICBQQ" allowfullscreen></iframe>
 <div class="card-content">
 <h3>Lab 2: Interaction</h3>
-<p>Implemented interactive components and user input handling.</p>
+<p>Lab 2 introduced interaction and state management.</p>
+<p>I learned how to capture user input and update the interface dynamically.</p>
 </div>
 </div>
 
@@ -110,7 +228,8 @@ footer{
 <iframe src="https://www.youtube.com/embed/Oem1rEbPZNA" allowfullscreen></iframe>
 <div class="card-content">
 <h3>Lab 3: Material Design</h3>
-<p>Applied Material Design principles for a better UI experience.</p>
+<p>Lab 3 focused on improving the visual design of the application.</p>
+<p>I learned how to apply Material Design components for a more professional user experience.</p>
 </div>
 </div>
 
@@ -118,21 +237,25 @@ footer{
 <iframe src="https://www.youtube.com/embed/oE34eL0DvDQ" allowfullscreen></iframe>
 <div class="card-content">
 <h3>Lab 4: Navigation</h3>
-<p>Implemented multi-screen navigation using Navigation Compose.</p>
+<p>Lab 4 focused on multi-screen navigation using Navigation Compose.</p>
+<p>I learned how to connect different screens and create a complete application flow.</p>
 </div>
 </div>
 
 <div class="card">
 <iframe src="https://www.youtube.com/embed/6QtmMqfDapg" allowfullscreen></iframe>
 <div class="card-content">
-<h3>Lab 5: Database</h3>
-<p>Integrated Room Database for local data persistence.</p>
+<h3>Lab 5: Data Storage</h3>
+<p>Lab 5 introduced data persistence concepts.</p>
+<p>I learned how mobile applications can store and retrieve user records for later use.</p>
 </div>
 </div>
 
 </div>
+</section>
 
-<h2 class="section-title" style="margin-top:60px;">Projects</h2>
+<section id="projects">
+<h2 class="section-title">Project Submissions</h2>
 
 <div class="grid">
 
@@ -140,30 +263,64 @@ footer{
 <iframe src="https://www.youtube.com/embed/STC0YvYZicA" allowfullscreen></iframe>
 <div class="card-content">
 <h3>Project 1: HealthTrack</h3>
-<p>
-A health tracking mobile application supporting SDG 3.
-Features include water tracking, exercise tracking,
-Weather API, Location Sensor and Firebase integration.
-</p>
+<p><strong>Problem Statement:</strong> Many university students forget to drink enough water and exercise regularly. HealthTrack helps users record daily water intake and exercise time to improve healthy habits.</p>
+<p><strong>Lessons Learned:</strong> I learned how to build a multi-screen Android application using Jetpack Compose, ViewModel, and Navigation Compose.</p>
+<a class="btn" href="https://github.com/a207427-sudo" target="_blank">View on GitHub</a>
 </div>
 </div>
 
 <div class="card">
 <iframe src="https://www.youtube.com/embed/kPjSoHKR5AA" allowfullscreen></iframe>
 <div class="card-content">
-<h3>Project 2</h3>
-<p>
-Advanced Android application developed using Jetpack Compose.
-</p>
+<h3>Project 2: HealthTrack Advanced</h3>
+<p><strong>Problem Statement:</strong> Project 2 extends HealthTrack with local storage, Firebase Firestore, Weather API, and Location Sensor to create a connected health monitoring application.</p>
+<p><strong>Lessons Learned:</strong> I learned how to integrate Firebase cloud storage, GPS sensor features, API-related functions, and local data persistence into an Android application.</p>
+<a class="btn" href="https://github.com/a207427-sudo" target="_blank">View on GitHub</a>
 </div>
 </div>
 
 </div>
+</section>
 
+<section id="reflection">
+<h2 class="section-title">Reflection & Learning Journey</h2>
+<div class="reflection">
+<p>Throughout this course, I learned how to develop Android applications step by step, starting from basic user interface design and moving toward more advanced functions. Lab 1 to Lab 5 helped me understand Jetpack Compose, state management, navigation, and data storage. In Project 1, I built a basic health tracking app, while Project 2 allowed me to extend the app with Firebase, API features, and sensor integration. The most challenging parts were configuring Firebase and location permission, but solving these problems improved my confidence in Android development.</p>
 </div>
+</section>
+
+<section id="skills">
+<h2 class="section-title">Skills & Tech Stack</h2>
+<div class="skills">
+<span>Kotlin</span>
+<span>Jetpack Compose</span>
+<span>Navigation Compose</span>
+<span>ViewModel</span>
+<span>SharedPreferences</span>
+<span>Firebase Firestore</span>
+<span>Weather API</span>
+<span>Location Sensor</span>
+<span>Android Studio</span>
+<span>GitHub Pages</span>
+</div>
+</section>
+
+<section id="resources">
+<h2 class="section-title">Resources & References</h2>
+<div class="resources">
+<ul>
+<li>Android Developer Documentation</li>
+<li>Firebase Documentation</li>
+<li>Jetpack Compose Documentation</li>
+<li>Google Location Services</li>
+<li>GitHub Pages Documentation</li>
+<li>ChatGPT was used for learning assistance, debugging support, and ePortfolio HTML generation.</li>
+</ul>
+</div>
+</section>
 
 <footer>
-© 2026 A207427 LIU YUYANG
+<p>© 2026 LIU YUYANG | A207427 | HealthTrack ePortfolio</p>
 </footer>
 
 </body>
